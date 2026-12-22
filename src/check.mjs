@@ -60,7 +60,7 @@ const tests = {
       }),
       page("/", { nojs: 1 }, async (p) => {
         const t = await p.locator("main").innerText();
-        for (const w of ["حيّاك", "وكالة لاين", "صندوق وارد موحّد", "كيف نعمل"]) ok(t.includes(w), "بدون جافاسكربت ناقص: " + w);
+        for (const w of ["حيّاك", "وكالة لاين", "منصة تواصل مؤسسي", "كيف نعمل"]) ok(t.includes(w), "بدون جافاسكربت ناقص: " + w);
       }),
     ]);
   },
