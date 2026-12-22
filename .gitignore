@@ -11,3 +11,6 @@ reel/audio/*.wav
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# مجلد بناء الصفحة الرئيسية
+src/node_modules/
